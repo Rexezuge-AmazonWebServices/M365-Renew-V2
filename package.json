@@ -30,7 +30,7 @@
     "eslint-config-prettier": "^10.1.x",
     "eslint-plugin-prettier": "^5.5.x",
     "globals": "^17.14.x",
-    "prettier": "^3.9.x",
+    "prettier": "^3.10.x",
     "serverless": "^4.47.x",
     "serverless-localstack": "^1.4.0",
     "typescript": "^6.0.x",
